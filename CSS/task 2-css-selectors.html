@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+
+    <style>
+        /* 1. Universal Selector */
+        * {
+            font-family: Verdana, Arial, sans-serif;
+        }
+
+        /* 2. Element Selector */
+        p {
+            color: darkblue;
+            font-size: 18px;
+        }
+
+        /* 3. ID Selector */
+        #heading {
+            color: crimson;
+            text-align: center;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        /* 4. Class Selector */
+        .course {
+            background-color: lightgoldenrodyellow;
+            font-size: 20px;
+        }
+
+        /* 5. Grouping Selector */
+        h1, h2 {
+            text-transform: uppercase;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            color: darkgreen;
+        }
+
+        /* 7. Child Selector */
+        div > p {
+            color: indigo;
+            font-weight: bold;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            background-color: lightskyblue;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            font-style: italic;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            border: 3px solid darkblue;
+            font-size: 16px;
+        }
+
+        /* 11. Pseudo-class Selectors */
+        button:hover {
+            background-color: orange;
+            font-size: 18px;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        li:first-child {
+            color: crimson;
+        }
+
+        li:last-child {
+            color: darkgreen;
+        }
+
+        li:nth-child(2) {
+            background-color: lightpink;
+        }
+
+        /* 12. Pseudo-elements */
+        .description::first-letter {
+            font-size: 36px;
+            color: crimson;
+        }
+
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        h2::before {
+            content: "★ ";
+        }
+
+        h2::after {
+            content: " ★";
+        }
+
+        h2 {
+            color: darkslateblue;
+            font-size: 26px;
+        }
+
+        h3 {
+            color: darkorange;
+            font-size: 22px;
+        }
+
+        li {
+            font-size: 18px;
+        }
+
+        a {
+            color: royalblue;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Course Information</h1>
+
+    <hr>
+
+    <h2>About Courses</h2>
+
+    <p class="description">
+        We provide different programming courses for students.
+        Students can learn practical skills through these courses.
+    </p>
+
+    <div>
+        <h3>Course Details</h3>
+        <p class="course">Java Programming - 3 Months</p>
+        <p>Python Programming - 2 Months</p>
+    </div>
+
+    <h2>Available Courses</h2>
+
+    <ul>
+        <li>Java</li>
+        <li>Python</li>
+        <li>Web Development</li>
+    </ul>
+
+    <h2>Student Details</h2>
+
+    <p>Name: Sandhya Solleti</p>
+    <p>Branch: CSE (AI &amp; ML)</p>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email">
+
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <h2>Useful Links</h2>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+</body>
+</html>
