@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.exe
 C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.deps.json
 C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.runtimeconfig.json
@@ -13,3 +14,20 @@ C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\refin
 C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.pdb
 C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.genruntimeconfig.cache
 C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\ref\BankingManagement.dll
+=======
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.exe
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.deps.json
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.runtimeconfig.json
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.dll
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\bin\Debug\net10.0\BankingManagement.pdb
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.AssemblyInfoInputs.cache
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.AssemblyInfo.cs
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.csproj.CoreCompileInputs.cache
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.sourcelink.json
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.dll
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\refint\BankingManagement.dll
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.pdb
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\BankingManagement.genruntimeconfig.cache
+C:\Users\sandh\OneDrive\Desktop\DAY 17\BankingManagement\obj\Debug\net10.0\ref\BankingManagement.dll
+>>>>>>> c5bcccb60f0c2621eb7001c409febb1ad815b4af
