@@ -1,0 +1,24 @@
+h1 {
+  text-align: center;
+  color: #243b55;
+}
+
+.filters {
+  text-align: center;
+  margin: 20px;
+}
+
+.filters a {
+  background: #243b55;
+  color: white;
+  padding: 10px 20px;
+  margin: 8px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.student-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}

@@ -1,0 +1,21 @@
+.home {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h1 {
+  color: #243b55;
+}
+
+p {
+  font-size: 18px;
+  margin: 20px;
+}
+
+a {
+  background: #243b55;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}

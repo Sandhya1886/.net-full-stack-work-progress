@@ -1,0 +1,16 @@
+<h1>Our Students</h1>
+
+<div class="filters">
+  <a routerLink="/students" [queryParams]="{department: 'CSE'}">CSE</a>
+  <a routerLink="/students" [queryParams]="{department: 'ECE'}">ECE</a>
+  <a routerLink="/students" [queryParams]="{department: 'IT'}">IT</a>
+  <a routerLink="/students">All Students</a>
+</div>
+
+<h3 *ngIf="department">Department: {{ department }}</h3>
+
+<div class="student-container">
+  @for (student of filteredStudents; track student.id) {
+    <app-student-card [student]="student"></app-student-card>
+  }
+</div>

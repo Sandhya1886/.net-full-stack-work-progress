@@ -1,0 +1,27 @@
+.details {
+  text-align: center;
+  padding: 40px;
+}
+
+.details img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.details h1 {
+  color: #243b55;
+}
+
+.details p {
+  font-size: 18px;
+}
+
+.details a {
+  display: inline-block;
+  background: #243b55;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
