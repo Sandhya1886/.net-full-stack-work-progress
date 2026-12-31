@@ -1,0 +1,101 @@
+
+<div class="container py-5">
+
+  <a
+    [routerLink]="['/shows', route.snapshot.paramMap.get('id')]"
+    class="btn btn-outline-secondary mb-4">
+    Back to Show Details
+  </a>
+
+  <h2 class="text-center mb-4">TV Show Episodes</h2>
+
+  <div class="mb-4">
+    <label class="form-label fw-bold">Filter by Season</label>
+
+    <select
+      class="form-select"
+      [(ngModel)]="selectedSeason"
+      (change)="applySeasonFilter()">
+
+      <option value="">All Seasons</option>
+
+      @for (season of seasons; track season) {
+        <option [value]="season">Season {{ season }}</option>
+      }
+
+    </select>
+  </div>
+
+  @if (loading) {
+    <div class="text-center py-5">
+      <div class="spinner-border text-primary"></div>
+      <p>Loading episodes...</p>
+    </div>
+  }
+
+  @if (errorMessage) {
+    <div class="alert alert-danger">{{ errorMessage }}</div>
+  }
+
+  @if (!loading && !errorMessage) {
+
+    @if (filteredEpisodes.length > 0) {
+
+      <div class="row g-4">
+
+        @for (episode of filteredEpisodes; track episode.id) {
+
+          <div class="col-md-6 col-lg-4">
+
+            <div class="card h-100 shadow-sm">
+
+              @if (episode.image?.medium) {
+                <img
+                  [src]="episode.image?.medium"
+                  class="card-img-top episode-image"
+                  [alt]="episode.name">
+              }
+
+              <div class="card-body">
+
+                <h5 class="card-title">
+                  {{ episode.name }}
+                </h5>
+
+                <p>
+                  <strong>Season:</strong>
+                  {{ episode.season }}
+                </p>
+
+                <p>
+                  <strong>Episode:</strong>
+                  {{ episode.number ?? 'N/A' }}
+                </p>
+
+                <p>
+                  <strong>Runtime:</strong>
+                  {{ episode.runtime | runtimeFormat }}
+                </p>
+
+                <p>
+                  {{ episode.summary | shortDescription:150 }}
+                </p>
+
+              </div>
+            </div>
+
+          </div>
+
+        }
+
+      </div>
+
+    } @else {
+      <div class="alert alert-warning text-center">
+        No episodes found.
+      </div>
+    }
+
+  }
+
+</div>

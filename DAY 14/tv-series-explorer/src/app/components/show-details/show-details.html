@@ -1,0 +1,95 @@
+
+<div class="container py-5">
+
+  <a routerLink="/shows" class="btn btn-outline-secondary mb-4">
+    Back to Shows
+  </a>
+
+  @if (loading) {
+    <div class="text-center py-5">
+      <div class="spinner-border text-primary"></div>
+      <p>Loading show details...</p>
+    </div>
+  }
+
+  @if (errorMessage) {
+    <div class="alert alert-danger">{{ errorMessage }}</div>
+  }
+
+  @if (show) {
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        @if (show.image?.original) {
+          <img
+            [src]="show.image?.original"
+            [alt]="show.name"
+            class="img-fluid rounded shadow">
+        } @else {
+          <div class="no-poster">No Image Available</div>
+        }
+      </div>
+
+      <div class="col-md-8">
+
+        <h2>{{ show.name }}</h2>
+
+        <p>
+          <strong>Language:</strong>
+          {{ show.language || 'Not Available' }}
+        </p>
+
+        <p>
+          <strong>Genres:</strong>
+          {{ show.genres | genreFormat }}
+        </p>
+
+        <p>
+          <strong>Rating:</strong>
+          {{ (show.rating?.average ?? null) | ratingStatus }}
+          ({{ show.rating?.average ?? 'N/A' }})
+        </p>
+
+        <p>
+          <strong>Runtime:</strong>
+          {{ show.runtime | runtimeFormat }}
+        </p>
+
+        <p>
+          <strong>Status:</strong>
+          {{ show.status | showStatus }}
+        </p>
+
+        <p>
+          <strong>Premiered:</strong>
+          {{ show.premiered ? (show.premiered | date:'mediumDate') : 'Not Available' }}
+        </p>
+
+        <p>
+          <strong>Description:</strong>
+        </p>
+
+        <p [innerHTML]="show.summary || 'No description available.'"></p>
+
+        @if (show.officialSite) {
+          <a
+            [href]="show.officialSite"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-primary me-2">
+            Official Website
+          </a>
+        }
+
+        <a
+          [routerLink]="['/shows', show.id, 'episodes']"
+          class="btn btn-primary">
+          View Episodes
+        </a>
+
+      </div>
+    </div>
+  }
+
+</div>

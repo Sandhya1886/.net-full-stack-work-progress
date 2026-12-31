@@ -1,0 +1,13 @@
+
+.episode-image {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card {
+  border: none;
+}
+
+.card-title {
+  font-weight: bold;
+}

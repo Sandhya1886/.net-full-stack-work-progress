@@ -1,0 +1,28 @@
+
+.show-card {
+  border: none;
+  transition: transform 0.3s;
+  overflow: hidden;
+}
+
+.show-card:hover {
+  transform: translateY(-5px);
+}
+
+.show-image {
+  height: 280px;
+  object-fit: cover;
+}
+
+.no-image {
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eeeeee;
+  color: #666666;
+}
+
+.card-title {
+  font-weight: bold;
+}

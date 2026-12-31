@@ -1,0 +1,14 @@
+
+h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.no-poster {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eeeeee;
+  border-radius: 8px;
+}
