@@ -1,0 +1,31 @@
+<h2>Submitted Applications</h2>
+
+@if (applications.length > 0) {
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Position</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (app of applications; track app.id) {
+        <tr>
+          <td>{{ app.id }}</td>
+          <td>{{ app.name }}</td>
+          <td>{{ app.email }}</td>
+          <td>{{ app.position }}</td>
+          <td>
+            <a [routerLink]="['/application', app.id]">View Details</a>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+} @else {
+  <p>No applications submitted yet.</p>
+}

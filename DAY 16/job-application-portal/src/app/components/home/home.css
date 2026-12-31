@@ -1,0 +1,27 @@
+.home {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.home h1 {
+  color: #173b70;
+}
+
+.home p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #173b70;
+  color: white;
+  padding: 12px 22px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 8px;
+}
+
+.secondary {
+  background: #198754;
+}

@@ -1,0 +1,17 @@
+<h2>Application Details</h2>
+
+@if (application) {
+  <div class="details">
+    <p><strong>Application ID:</strong> {{ application.id }}</p>
+    <p><strong>Name:</strong> {{ application.name }}</p>
+    <p><strong>Username:</strong> {{ application.username }}</p>
+    <p><strong>Email:</strong> {{ application.email }}</p>
+    <p><strong>Age:</strong> {{ application.age }}</p>
+    <p><strong>Position:</strong> {{ application.position }}</p>
+    <p><strong>Qualification:</strong> {{ application.qualification }}</p>
+  </div>
+} @else {
+  <p>Application not found.</p>
+}
+
+<a routerLink="/applications">Back to Applications</a>

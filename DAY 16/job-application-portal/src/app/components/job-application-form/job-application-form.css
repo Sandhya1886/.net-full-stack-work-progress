@@ -1,0 +1,42 @@
+.form-container {
+  max-width: 550px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #173b70;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+small {
+  display: block;
+  color: red;
+  margin-top: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 22px;
+  background: #173b70;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

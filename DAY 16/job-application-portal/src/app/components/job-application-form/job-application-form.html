@@ -1,0 +1,63 @@
+<div class="form-container">
+  <h2>Job Application Form</h2>
+
+  <form [formGroup]="applicationForm" (ngSubmit)="submitApplication()">
+
+    <label>Full Name</label>
+    <input type="text" formControlName="name">
+    @if (applicationForm.get('name')?.touched && applicationForm.get('name')?.invalid) {
+      <small>Enter a valid name using letters only.</small>
+    }
+
+    <label>Username</label>
+    <input type="text" formControlName="username">
+    @if (applicationForm.get('username')?.touched && applicationForm.get('username')?.invalid) {
+      <small>Username must be 4–15 characters (letters, numbers or underscore).</small>
+    }
+
+    <label>Email</label>
+    <input type="email" formControlName="email">
+    @if (applicationForm.get('email')?.touched && applicationForm.get('email')?.invalid) {
+      <small>Enter a valid email address.</small>
+    }
+
+    <label>Age</label>
+    <input type="number" formControlName="age">
+    @if (applicationForm.get('age')?.touched && applicationForm.get('age')?.invalid) {
+      <small>Age must be between 18 and 60.</small>
+    }
+
+    <label>Position</label>
+    <select formControlName="position">
+      <option value="">Select Position</option>
+      <option value="Angular Developer">Angular Developer</option>
+      <option value="Java Developer">Java Developer</option>
+      <option value="Python Developer">Python Developer</option>
+      <option value="Data Analyst">Data Analyst</option>
+    </select>
+
+    <label>Qualification</label>
+    <select formControlName="qualification">
+      <option value="">Select Qualification</option>
+      <option value="B.Tech">B.Tech</option>
+      <option value="B.Sc">B.Sc</option>
+      <option value="BCA">BCA</option>
+      <option value="MCA">MCA</option>
+      <option value="M.Tech">M.Tech</option>
+    </select>
+
+    <label>Password</label>
+    <input type="password" formControlName="password">
+    @if (applicationForm.get('password')?.touched && applicationForm.get('password')?.invalid) {
+      <small>Use at least 8 characters, including uppercase, lowercase, number and special character.</small>
+    }
+
+    <label>Confirm Password</label>
+    <input type="password" formControlName="confirmPassword">
+    @if (applicationForm.get('confirmPassword')?.touched && applicationForm.hasError('passwordMismatch')) {
+      <small>Passwords do not match.</small>
+    }
+
+    <button type="submit">Submit Application</button>
+  </form>
+</div>
